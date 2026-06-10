@@ -1,0 +1,46 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Favoritos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card *ngFor="let noticia of favoritos">
+
+    <img
+      *ngIf="noticia.urlToImage"
+      [src]="noticia.urlToImage"
+      alt="Imagem da notícia"
+    >
+
+    <ion-card-header>
+      <ion-card-title>
+        {{ noticia.title }}
+      </ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <p>{{ noticia.description }}</p>
+
+      <br>
+
+      <ion-button
+        expand="block"
+        (click)="abrirNoticia(noticia.url)">
+        Ler Mais
+      </ion-button>
+
+      <ion-button
+        expand="block"
+        color="danger"
+        (click)="removerFavorito(noticia.url)">
+        Remover
+      </ion-button>
+
+    </ion-card-content>
+
+  </ion-card>
+
+</ion-content>

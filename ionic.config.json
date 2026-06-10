@@ -1,0 +1,7 @@
+{
+  "name": "SuamNews",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

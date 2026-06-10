@@ -1,0 +1,28 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Equipe SuamNews</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card *ngFor="let membro of integrantes">
+
+    <img
+      [src]="membro.foto"
+      alt="Foto do integrante"
+    >
+
+    <ion-card-header>
+      <ion-card-title>
+        {{ membro.nome }}
+      </ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      {{ membro.funcao }}
+    </ion-card-content>
+
+  </ion-card>
+
+</ion-content>
